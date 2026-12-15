@@ -1,16 +1,28 @@
-## Hi there 👋
+# Tamas Tuzes-Katai
 
-<!--
-**tamas-adlucia/tamas-adlucia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Architect · Founder of Adlucia**
 
-Here are some ideas to get you started:
+I design and build scalable software platforms, with a focus on
+software architecture, developer experience and AI-native systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of expertise
+
+- Software Architecture & Distributed Systems
+- C# / .NET
+- TypeScript, React & Angular
+- AI & Agentic Systems
+- Cloud Infrastructure
+- Enterprise Low-code Platforms
+
+## Currently building
+
+### [Adlucia](https://adlucia.com)
+
+Building the next generation of intelligent digital
+advertising infrastructure.
+
+## Connect
+
+- Website: [adlucia.com](https://adlucia.com)
+- Email: [tamas@adlucia.com](mailto:tamas@adlucia.com)
+- Location: Târgu Mureș, Romania
